@@ -39,6 +39,6 @@ hyperparameter tuning and model evaluation.
 
 ## Project Files
 
-- [View full project report](report/Diabetes-Risk-Prediction-Report.pdf)
-- [Download Orange workflow](workflow/diabetes-prediction-orange-workflow.ows)
+- [View full project report](./Diabetes-Risk-Prediction-Report.pdf)
+- [Download Orange workflow](./Diabetes-Prediction-Workflow.ows)
 - [View Python tuning code](code/decision-tree-grid-search.py)
