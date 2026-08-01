@@ -1,2 +1,44 @@
-# diabetes-risk-prediction.
-Developed an end-to-end machine learning classification workflow using 16,360 healthcare records, including data cleaning, feature selection and hyperparameter tuning. Compared Logistic Regression, Decision Tree and SVM models, achieving a best result of 0.833 AUC and 75.3% accuracy. Scored 100/100 and ranked 1st in cohort.
+# Diabetes Risk Prediction
+
+An end-to-end machine-learning classification project developed using
+Orange Data Mining and Python to predict diabetes risk from healthcare
+and lifestyle data.
+
+## Project Overview
+
+This project analysed 16,360 healthcare records and compared three
+classification models:
+
+- Logistic Regression
+- Decision Tree
+- Support Vector Machine
+
+The workflow included exploratory data analysis, missing-value treatment,
+category standardisation, outlier removal, feature selection,
+hyperparameter tuning and model evaluation.
+
+## Key Results
+
+- Best model: Logistic Regression
+- AUC: 0.833
+- Accuracy: 75.3%
+- Precision: 74.9%
+- Recall: 75.3%
+- Decision Tree optimal depth: 4
+- Final result: 100/100, ranked 1st in cohort
+
+## Tools and Techniques
+
+- Orange Data Mining
+- Python
+- scikit-learn
+- GridSearchCV
+- Exploratory Data Analysis
+- Information Gain Feature Selection
+- AUC, Accuracy, Precision and Recall
+
+## Project Files
+
+- [View full project report](report/Diabetes-Risk-Prediction-Report.pdf)
+- [Download Orange workflow](workflow/diabetes-prediction-orange-workflow.ows)
+- [View Python tuning code](code/decision-tree-grid-search.py)
